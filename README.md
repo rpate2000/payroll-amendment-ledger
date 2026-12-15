@@ -4,6 +4,8 @@
 
 ## Result preview
 
+[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/payroll-amendment-ledger/)
+
 ![Gross unresolved payroll exposure falls from 22.04 million units on day 7 to 2.13 million on day 15.](./preview.svg)
 
 The same 720,000 synthetic bookings are compared at every checkpoint. Day 15 is the first shown below the 4 million-unit review trigger.
