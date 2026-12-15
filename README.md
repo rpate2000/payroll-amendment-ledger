@@ -4,7 +4,7 @@
 
 ## Result preview
 
-[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/payroll-amendment-ledger/)
+[Open the standalone interactive demo](https://rydham-analytics-previews-0100.vercel.app/payroll-amendment-ledger/)
 
 ![Gross unresolved payroll exposure falls from 22.04 million units on day 7 to 2.13 million on day 15.](./preview.svg)
 
