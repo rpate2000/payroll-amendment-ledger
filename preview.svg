@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 455" role="img" aria-labelledby="title desc">
+<title id="title">Payroll Amendment Ledger: gross unresolved exposure by arrival cutoff</title>
+<desc id="desc">Region 3, cycles 8–19. Gross unresolved exposure declines from 22.04 million units at day 7 to 2.13 million at day 15 and zero at day 24. The review trigger is 4.00 million units.</desc>
+<rect width="640" height="455" rx="16" fill="#121c24"/>
+<g font-family="system-ui,sans-serif">
+<text x="36" y="38" fill="#82ead0" font-size="16" font-weight="700" letter-spacing="1.8">SYNTHETIC CONTROL REPLAY</text>
+<text x="36" y="76" fill="#f5fafb" font-size="28" font-weight="750">When does the review clear?</text>
+<text x="36" y="108" fill="#c0cbd2" font-size="18">Region 3 · cycles 8–19 · same 720,000 bookings</text>
+<g fill="#c0cbd2" font-size="17"><path d="M76 338.0H586" stroke="#3b4a54"/><text x="61" y="343.0" text-anchor="end">0</text><path d="M76 262.8H586" stroke="#3b4a54"/><text x="61" y="267.8" text-anchor="end">8</text><path d="M76 187.6H586" stroke="#3b4a54"/><text x="61" y="192.6" text-anchor="end">16</text><path d="M76 112.4H586" stroke="#3b4a54"/><text x="61" y="117.4" text-anchor="end">24</text><circle cx="76" cy="130.8" r="5" fill="#82ead0" stroke="#121c24" stroke-width="2"/><text x="76" y="369" text-anchor="middle">7</text><circle cx="166" cy="207.6" r="5" fill="#82ead0" stroke="#121c24" stroke-width="2"/><text x="166" y="369" text-anchor="middle">10</text><circle cx="226" cy="260.2" r="5" fill="#82ead0" stroke="#121c24" stroke-width="2"/><text x="226" y="369" text-anchor="middle">12</text><circle cx="316" cy="318.0" r="5" fill="#82ead0" stroke="#121c24" stroke-width="2"/><text x="316" y="369" text-anchor="middle">15</text><circle cx="406" cy="328.6" r="5" fill="#82ead0" stroke="#121c24" stroke-width="2"/><text x="406" y="369" text-anchor="middle">18</text><circle cx="586" cy="338.0" r="5" fill="#82ead0" stroke="#121c24" stroke-width="2"/><text x="586" y="369" text-anchor="middle">24</text></g>
+<text x="77" y="150" fill="#c0cbd2" font-size="16">Gross unresolved exposure · millions of units</text>
+<polygon points="76,338 76,130.8 166,207.6 226,260.2 316,318.0 406,328.6 586,338.0 586,338" fill="#82ead0" fill-opacity=".11"/>
+<path d="M76 300.4H586" stroke="#ffbc7d" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="76,130.8 166,207.6 226,260.2 316,318.0 406,328.6 586,338.0" stroke="#82ead0" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<g fill="#82ead0" font-size="19" font-weight="750">
+<text x="84" y="120.8">22.04M</text>
+<text x="308" y="342.0" text-anchor="end">2.13M</text>
+</g>
+<text x="583" y="291.4" fill="#ffbc7d" font-size="18" text-anchor="end">4.00M review trigger</text>
+<text x="331" y="399" fill="#c0cbd2" text-anchor="middle" font-size="17">Arrival cutoff · days after each cycle</text>
+<text x="36" y="429" fill="#f5fafb" font-size="16">Review at day 7; below trigger at the day 15 checkpoint.</text>
+</g></svg>

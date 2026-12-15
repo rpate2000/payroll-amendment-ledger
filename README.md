@@ -2,6 +2,12 @@
 
 **Decision:** Is the gross exposure from retroactive payroll corrections above a review trigger, even if the signed variance looks small? Reconstruct what a reviewer actually knew at a selected cutoff, then compare with the complete synthetic ledger. This is a data-pipeline and UAT exercise, not a payroll calculator or a claim of production payroll experience.
 
+## Result preview
+
+![Gross unresolved payroll exposure falls from 22.04 million units on day 7 to 2.13 million on day 15.](./preview.svg)
+
+The same 720,000 synthetic bookings are compared at every checkpoint. Day 15 is the first shown below the 4 million-unit review trigger.
+
 | Evidence | Observed result |
 |---|---:|
 | Unique authored facts, seed 1612 | 8,909,520 |
